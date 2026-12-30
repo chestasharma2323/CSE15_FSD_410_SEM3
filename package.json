@@ -1,0 +1,18 @@
+{
+  "name": "first-java-class",
+  "version": "1.0.0",
+  "description": "this is my first project",
+  "license": "ISC",
+  "author": "Ayush Anand",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
